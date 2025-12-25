@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Portfolio</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="flex justify-between items-center p-5 border bg-blue-600 text-white fixed top-0 w-full z-1">
+        <a href="" class="text-xl font-bold">Om <span class="bg-green-500 rounded-xl p-1">Maithani</span></a>
+        <div class="inline-flex items-center">
+            <input type="checkbox" id="toggle" class="peer hidden" />
+            <label for="toggle"
+                class="relative inline-block h-8 w-16 cursor-pointer rounded-full bg-black/25 transition-all duration-300 after:content-[''] after:absolute after:top-1 after:left-1 after:h-6 after:w-6 after:rounded-full after:bg-white after:transition-all after:duration-300 peer-checked:bg-indigo-500 peer-checked:after:translate-x-8">
+            </label>
+        </div>
+
+        <!-- NAVBAR -->
+        <nav class="hidden lg:flex gap-10">
+            <a href="#Home">Home</a>
+            <a href="#About">About</a>
+            <a href="#Skills">Skills</a>
+            <a href="#Services">Services</a>
+            <a href="#Portfolio">Portfolio</a>
+            <a href="#Contact">Contact</a>
+        </nav>
+
+        <!-- TOGGLE BUTTON -->
+        <span class="lg:hidden">
+            <i class="fa-solid fa-list text-2xl cursor-pointer"></i>
+        </span>
+    </header>
+
+    <!-- HOME -->
+    <main id="Home">
+        <section class="lg:flex justify-around pt-32 text-center items-center lg:min-h-screen">
+            <div class="space-y-2">
+                <h1 class="text-4xl font-extrabold">Hello my name is Om Maithani</h1>
+                <p class="text-xl">I'am a Btech Student</p>
+                <div class="text-2xl">
+                    <span><i class="fa-brands fa-linkedin"></i></span>
+                    <span><i class="fa-brands fa-facebook"></i></span>
+                    <span><i class="fa-brands fa-instagram"></i></span>
+                    <span><i class="fa-brands fa-twitter"></i></span>
+                </div>
+                <div>
+                    <button
+                        class="bg-green-500 rounded-full p-2 text-xl mt-3 hover:bg-blue-600 border hover:border-2 "><a
+                            href="/images/resume.jpeg" target="_blank">Download CV</a></button>
+                </div>
+            </div>
+            <div class="lg:w-75 lg:h-75 bounce-slow pt-9">
+                <img src="/images/pic1.jpeg" alt="Om Maithani">
+            </div>
+    </main>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="lg:min-h-screen py-20 px-6" id="About">
+        <h2 class="text-4xl font-extrabold text-center mb-14">About <span class="text-green-600">Me</span></h2>
+        <div class="lg:flex gap-10 justify-center">
+            <div class=" lg:w-75 lg:h-75">
+                <img src="/images/pic1.jpeg" alt="">
+            </div>
+            <div class="lg:max-w-[50%]">
+                <h2 class="text-xl font-bold my-2">I'am Software Developer</h2>
+                <p>Hello my name is Om Maithani, I did btech in computer engineering, Did some courses and internships in languages like
+                    C,C++,Java,Python,html,css.Full
+                    stack development involves working on both the frontend (UI, user experience) and backend
+                    (server, database, logic) of web apps.I choose Full stack devs as it handles everything
+                    from designing
+                    interfaces with React or Angular to building APIs and managing databases with Node.js or
+                    Python. They bridge the gap between client-side and server-side tech, ensuring smooth data
+                    flow and functionality. Skills like mastering multiple languages, debugging, and
+                    understanding deployment pipelines are key. </p>
+                <button class="bg-green-500 rounded-full p-2 text-xl mt-3 hover:border-2">Read more</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="lg:min-h-screen  text-white py-20 px-6 " id="Skills">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl font-extrabold text-center mb-16 text-black">
+                My <span class="text-green-600">Skills</span>
+            </h1>
+            <div class="grid grid-cols-1 gap-8">
+                <div class="bg-[#2a2f3b] p-8 rounded-2xl">
+                    <div class="mb-6">
+                        <div class="flex justify-between mb-2 font-semibold">
+                            <span>HTML / CSS</span>
+                            <span>81%</span>
+                        </div>
+                        <div class="w-full bg-gray-700 h-2.5 rounded-full overflow-hidden">
+                            <div class="bg-blue-600 h-full rounded-full w-[81%]"></div>
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <div class="flex justify-between mb-2 font-semibold">
+                            <span>C++</span>
+                            <span>82%</span>
+                        </div>
+                        <div class="w-full bg-gray-700 h-2.5 rounded-full overflow-hidden">
+                            <div class="bg-blue-600 h-full rounded-full w-[82%]"></div>
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <div class="flex justify-between mb-2 font-semibold">
+                            <span>MERN Stack</span>
+                            <span>72%</span>
+                        </div>
+                        <div class="w-full bg-gray-700 h-2.5 rounded-full overflow-hidden">
+                            <div class="bg-blue-600 h-full rounded-full w-[72%]"></div>
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <div class="flex justify-between mb-2 font-semibold">
+                            <span>JavaScript</span>
+                            <span>73%</span>
+                        </div>
+                        <div class="w-full bg-gray-700 h-2.5 rounded-full overflow-hidden">
+                            <div class="bg-blue-600 h-full rounded-full w-[73%]"></div>
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <div class="flex justify-between mb-2 font-semibold">
+                            <span>Java</span>
+                            <span>77%</span>
+                        </div>
+                        <div class="w-full bg-gray-700 h-2.5 rounded-full overflow-hidden">
+                            <div class="bg-blue-600 h-full rounded-full w-[77%]"></div>
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <div class="flex justify-between mb-2 font-semibold">
+                            <span>Data Structures & Algorithm</span>
+                            <span>72%</span>
+                        </div>
+                        <div class="w-full bg-gray-700 h-2.5 rounded-full overflow-hidden">
+                            <div class="bg-blue-600 h-full rounded-full w-[72%]"></div>
+                        </div>
+                    </div>
+                    <div class="mb-2">
+                        <div class="flex justify-between mb-2 font-semibold">
+                            <span>DBMS</span>
+                            <span>60%</span>
+                        </div>
+                        <div class="w-full bg-gray-700 h-2.5 rounded-full overflow-hidden">
+                            <div class="bg-blue-600 h-full rounded-full w-[60%]"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="lg:min-h-screen text-white py-20 px-6 font-sans" id="Services">
+        <div class="max-w-6xl mx-auto">
+            <h1 class="text-4xl lg:text-4xl font-extrabold text-center mb-16 text-black">
+                My<span class="text-green-600"> Certifications</span>
+            </h1>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div
+                    class="bg-[#2a2f3b] p-8 rounded-2xl border-2 border-transparent hover:border-blue-600 transition-all duration-300 group text-center shadow-lg">
+                    <div class="flex justify-center mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            class="w-16 h-16 text-blue-600 transition-transform group-hover:scale-110" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">CCC</h3>
+                    <p class="text-gray-400 mb-8 leading-relaxed">
+                        Fundamental concepts like computer basics, internet, email, and digital safety. It's often a
+                        prerequisite for government job eligibility and a great starting point for beginners
+                    </p>
+                    <a href="/images/c1.jpeg" target="_blank"
+                        class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-8 rounded-full shadow-[0_0_15px_rgba(37,99,235,0.4)] transition-all">
+                        View Certificate
+                    </a>
+                </div>
+                <div
+                    class="bg-[#2a2f3b] p-8 rounded-2xl border-2 border-transparent hover:border-blue-600 transition-all duration-300 group text-center shadow-[0_0_20px_rgba(37,99,235,0.2)]">
+                    <div class="flex justify-center mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 text-blue-600" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">DMCP</h3>
+                    <p class="text-gray-400 mb-8 leading-relaxed">
+                        Focusing on programming languages and software development. It covers languages like C, C++,
+                        Java, and more. Great for aspiring developers or those wanting to build coding skills
+                    </p>
+                    <a href="/images/c1.jpeg" target="_blank"
+                        class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-8 rounded-full shadow-[0_0_15px_rgba(37,99,235,0.6)] transition-all">
+                        View Certificate
+                    </a>
+                </div>
+                <div
+                    class="bg-[#2a2f3b] p-8 rounded-2xl border-2 border-transparent hover:border-blue-600 transition-all duration-300 group text-center shadow-lg">
+                    <div class="flex justify-center mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            class="w-16 h-16 text-blue-600 transition-transform group-hover:scale-110" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Web development</h3>
+                    <p class="text-gray-400 mb-8 leading-relaxed">
+                        Focuses on building skills in HTML, CSS, JavaScript, and frameworks like React or Node.js. It
+                        covers server-side programming, databases, and deployment
+                    </p>
+                    <a href="/images/c1.jpeg" target="_blank"
+                        class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-8 rounded-full shadow-[0_0_15px_rgba(37,99,235,0.4)] transition-all">
+                        View Certificate
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--PORTFOLIO-->
+    <section id="Portfolio" class="py-20 px-6">
+        <h1 class="text-4xl font-extrabold text-center mb-16">
+            My <span class="text-green-600">Portfolio</span>
+        </h1>
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <section class="relative group overflow-hidden rounded-xl shadow-lg">
+                <img src="/images/pj1.jpeg" alt="HTML CSS Project"
+                    class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                <div
+                    class="absolute inset-0 bg-black/70 flex flex-col items-center justify-center text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 px-4">
+                    <h2 class="text-xl font-bold mb-2">HTML CSS Project</h2>
+                    <p class="text-sm mb-4">Responsive website using HTML & CSS.</p>
+                    <a href="#" class="bg-green-500 hover:bg-green-600 px-5 py-2 rounded-full transition">
+                        View Project
+                    </a>
+                </div>
+            </section>
+            <section class="relative group overflow-hidden rounded-xl shadow-lg">
+                <img src="/images/pj2.jpeg" alt="JavaScript Project"
+                    class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                <div
+                    class="absolute inset-0 bg-black/70 flex flex-col items-center justify-center text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 px-4">
+                    <h2 class="text-xl font-bold mb-2">JavaScript Project</h2>
+                    <p class="text-sm mb-4">Interactive UI built using JavaScript.</p>
+                    <a href="#" class="bg-green-500 hover:bg-green-600 px-5 py-2 rounded-full transition">
+                        View Project
+                    </a>
+                </div>
+            </section>
+            <section class="relative group overflow-hidden rounded-xl shadow-lg">
+                <img src="/images/pj3.jpeg" alt="Tailwind Project"
+                    class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                <div
+                    class="absolute inset-0 bg-black/70 flex flex-col items-center justify-center text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 px-4">
+                    <h2 class="text-xl font-bold mb-2">Tailwind Project</h2>
+                    <p class="text-sm mb-4">Modern UI built with Tailwind CSS.</p>
+                    <a href="#" class="bg-green-500 hover:bg-green-600 px-5 py-2 rounded-full transition">
+                        View Project
+                    </a>
+                </div>
+            </section>
+            <section class="relative group overflow-hidden rounded-xl shadow-lg">
+                <img src="/images/pj4.jpeg" alt="React Project"
+                    class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                <div
+                    class="absolute inset-0 bg-black/70 flex flex-col items-center justify-center text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 px-4">
+                    <h2 class="text-xl font-bold mb-2">React Project</h2>
+                    <p class="text-sm mb-4">Component-based React application.</p>
+                    <a href="#" class="bg-green-500 hover:bg-green-600 px-5 py-2 rounded-full transition">
+                        View Project
+                    </a>
+                </div>
+            </section>
+            <section class="relative group overflow-hidden rounded-xl shadow-lg">
+                <img src="/images/pj5.jpeg" alt="Landing Page"
+                    class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                <div
+                    class="absolute inset-0 bg-black/70 flex flex-col items-center justify-center text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 px-4">
+                    <h2 class="text-xl font-bold mb-2">Landing Page</h2>
+                    <p class="text-sm mb-4">High-conversion landing page design.</p>
+                    <a href="#" class="bg-green-500 hover:bg-green-600 px-5 py-2 rounded-full transition">
+                        View Project
+                    </a>
+                </div>
+            </section>
+            <section class="relative group overflow-hidden rounded-xl shadow-lg">
+                <img src="/images/pj6.jpeg" alt="Portfolio Website"
+                    class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110">
+                <div
+                    class="absolute inset-0 bg-black/70 flex flex-col items-center justify-center text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 px-4">
+                    <h2 class="text-xl font-bold mb-2">Portfolio Website</h2>
+                    <p class="text-sm mb-4">Personal portfolio website.</p>
+                    <a href="#" class="bg-green-500 hover:bg-green-600 px-5 py-2 rounded-full transition">
+                        View Project
+                    </a>
+                </div>
+            </section>
+        </section>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="lg:min-h-screen py-20 px-6" id="Contact">
+        <h1 class="  text-4xl font-extrabold text-center mb-6">
+            Contact<span class="text-green-600"> Me</span>
+        </h1>
+        <form class="space-y-9 p-10 ">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <input type="text" placeholder="First Name"
+                    class="w-full p-3 bg-gray-800 text-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-600">
+                <input type="text" placeholder="Last Name"
+                    class="w-full p-3 bg-gray-800 text-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-600">
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <input type="email" placeholder="E-mail Address"
+                    class="w-full p-3 bg-gray-800 text-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-600">
+                <input type="tel" placeholder="Mobile Number"
+                    class="w-full p-3 bg-gray-800 text-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-600">
+            </div>
+            <textarea placeholder="Write Your Query" rows="6"
+                class="w-full p-3 bg-gray-800 text-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-600"></textarea>
+            <div class="flex justify-center">
+                <button type="submit" class="bg-blue-600 text-white p-3 rounded-full hover:bg-blue-700">Send Message
+                </button>
+            </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-8">
+        <section class="flex justify-center items-center gap-4">
+            <a href="tel:+1234567890"
+                class="flex items-center justify-center w-12 h-12 rounded-full hover:bg-blue-600 text-2xl"
+                aria-label="Call">
+                <i class="fa-solid fa-phone"></i>
+            </a>
+            <a href="mailto:example@example.com"
+                class="flex items-center justify-center w-12 h-12 rounded-full hover:bg-blue-600 text-2xl"
+                aria-label="Email">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+        </section>
+    </footer>
+</body>
+
+</html>

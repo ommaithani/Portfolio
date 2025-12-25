@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+body {
+    background-color: rgb(191, 213, 191);
+}
+
+nav a:hover {
+    font-size: 18px;
+    color: aqua;
+    transition: all;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-in-out;
+}
+
+@keyframes bounce-slow {
+
+    0%,
+    100% {
+        transform: translateY(-10px);
+    }
+
+    50% {
+        transform: translateY(-25px);
+    }
+}
+
+.bounce-slow {
+    animation: bounce-slow 6s ease-in-out infinite;
+}
